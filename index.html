@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto Geração Tech</title>
+  <style>
+    :root {
+      --primary-blue: #1e3a8a;
+      --light-blue: #3b82f6;
+      --white: #ffffff;
+      --font-sans: 'Helvetica Neue', Arial, sans-serif;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: var(--font-sans); line-height:1.6; color:#333; }
+    header, section, footer { width:100%; }
+    a { text-decoration:none; color:inherit; }
+    .container { max-width:1200px; margin:0 auto; padding:0 1rem; }
+
+    /* Header */
+    header { background:#fff; position:sticky; top:0; z-index:100; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+    .navbar { display:flex; align-items:center; justify-content:space-between; height:60px; }
+    .navbar ul { display:flex; gap:1rem; list-style:none; }
+    .navbar a:hover { color: var(--light-blue); }
+
+    /* Hero */
+    .hero { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:4rem 1rem; background:var(--primary-blue); color:var(--white); }
+    .hero h1 { font-size:2.5rem; margin-bottom:1rem; }
+    .hero p { font-size:1.25rem; margin-bottom:2rem; }
+    .btn-primary { background:var(--light-blue); color:var(--white); padding:.75rem 1.5rem; border:none; border-radius:4px; font-size:1rem; cursor:pointer; }
+    .btn-primary:hover { background:#2563eb; }
+
+    /* Sections */
+    .section-title { text-align:center; margin:3rem 0 1.5rem; font-size:2rem; color:var(--primary-blue); }
+    #sobre p { max-width:800px; margin:0 auto; }
+    .grid { display:grid; gap:1.5rem; }
+    .courses { grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); padding:0 1rem; }
+    .course-item { background:#f3f4f6; padding:1.5rem; border-radius:8px; text-align:center; }
+
+    /* Galeria */
+    .gallery { grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); padding:0 1rem; }
+    .gallery img { width:100%; height:auto; border-radius:8px; }
+
+    /* Depoimentos */
+    .testimonials { display:flex; flex-direction:column; gap:1.5rem; padding:0 1rem; }
+    .testimonial { background:#f9fafb; padding:1.5rem; border-left:4px solid var(--light-blue); border-radius:4px; }
+
+    /* Call to action */
+    .cta { background:var(--primary-blue); color:var(--white); text-align:center; padding:3rem 1rem; }
+    .cta h2 { font-size:2rem; margin-bottom:1rem; }
+
+    /* Footer */
+    footer { background:#1f2937; color:#9ca3af; text-align:center; padding:1.5rem 1rem; }
+    footer a { color:#9ca3af; margin:0 .5rem; }
+    footer a:hover { color:var(--white); }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+      <div class="logo">
+        <img src="logo-acesso.png" alt="Acesso Informática" height="40">
+        <img src="logo-geracao-tech.png" alt="Projeto Geração Tech" height="40">
+      </div>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a class="btn-primary" href="#cta">Quero minha vaga!</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="container">
+      <h1>Projeto Geração Tech</h1>
+      <p><em>“Transformando jovens em protagonistas do futuro digital”</em></p>
+      <a class="btn-primary" href="#cta">Quero adquirir minha vaga!</a>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre">
+    <h2 class="section-title">Sobre o Projeto</h2>
+    <div class="container">
+      <p>
+        O <strong>Projeto Geração Tech</strong> é uma iniciativa social que oferece bolsas de estudo com descontos especiais para crianças e jovens de <strong>7 a 24 anos</strong>. Nossa missão é <strong>incluir, capacitar e preparar jovens</strong> para os desafios do século XXI, por meio de cursos de tecnologia e habilidades socioemocionais, tudo com infraestrutura completa e instrutores especializados.
+      </p>
+    </div>
+  </section>
+
+  <!-- Cursos -->
+  <section id="cursos">
+    <h2 class="section-title">Cursos Oferecidos</h2>
+    <div class="container grid courses">
+      <div class="course-item">💻 Informática para Todas as Idades</div>
+      <div class="course-item">🤖 Introdução à Robótica</div>
+      <div class="course-item">🎮 Introdução à Criação de Games</div>
+      <div class="course-item">📱 Programação para Celulares</div>
+      <div class="course-item">🎤 Oratória e Liderança</div>
+      <div class="course-item">💰 Educação Financeira</div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria">
+    <h2 class="section-title">Galeria de Fotos</h2>
+    <div class="container grid gallery">
+      <!-- cada URL puxa uma foto livre de direitos via Unsplash -->
+      <img src="https://source.unsplash.com/600x400/?kids,computer"     alt="Aula de informática">
+      <img src="https://source.unsplash.com/600x400/?kids,robotics"     alt="Oficina de robótica">
+      <img src="https://source.unsplash.com/600x400/?kids,gaming"       alt="Criação de games">
+      <img src="https://source.unsplash.com/600x400/?kids,public-speaking" alt="Evento de oratória">
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos">
+    <h2 class="section-title">Depoimentos</h2>
+    <div class="container testimonials">
+      <div class="testimonial">
+        “Graças ao Projeto Geração Tech, consegui aprender informática e hoje trabalho com tecnologia!”<br>
+        <strong>– Maria Clara, 17 anos</strong>
+      </div>
+      <div class="testimonial">
+        “A robótica me ajudou a desenvolver meu raciocínio lógico e criatividade.”<br>
+        <strong>– João Pedro, 12 anos</strong>
+      </div>
+      <div class="testimonial">
+        “Me sinto mais confiante para falar em público e sonhar com minha carreira.”<br>
+        <strong>– Ana Beatriz, 19 anos</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section id="cta" class="cta">
+    <div class="container">
+      <h2>Garanta sua vaga e comece a construir seu futuro hoje mesmo!</h2>
+      <a class="btn-primary" href="https://seu-formulario-de-inscricao.com" target="_blank">Quero adquirir minha vaga!</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Acesso Informática • Rua Exemplo, 123 – Belo Horizonte, MG • (31) 98402-6086</p>
+    <p>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">WhatsApp</a>
+    </p>
+    <p>© 2025 Projeto Geração Tech. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
